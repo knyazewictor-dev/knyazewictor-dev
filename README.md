@@ -1,5 +1,7 @@
 [![Victor Knyazev | Marketing Director and AI Product Builder](github-vk.png)](https://vknyazev.pro/en/product-builder/?utm_source=github&utm_medium=profile&utm_campaign=builder)
 
+**[Try the dealership price test](https://knyazewictor-dev.github.io/ai-brief-kit/demo/?utm_source=github_profile#en)** · **[Куда делись 400 000 ₽? Пройти тест](https://knyazewictor-dev.github.io/ai-brief-kit/demo/?utm_source=github_profile)**
+
 **[Try AI Brief Kit](https://knyazewictor-dev.github.io/ai-brief-kit/#en)** · [Acceptance tests](https://github.com/knyazewictor-dev/ai-brief-kit#test-the-first-release) · [Собрать бриф на русском](https://knyazewictor-dev.github.io/ai-brief-kit/)
 
 ## What happens after the demo?
