@@ -1,5 +1,7 @@
 [![Victor Knyazev | Marketing Director and AI Product Builder](github-vk.png)](https://vknyazev.pro/en/product-builder/?utm_source=github&utm_medium=profile&utm_campaign=builder)
 
+**[Try AI Brief Kit](https://knyazewictor-dev.github.io/ai-brief-kit/#en)** · [Acceptance tests](https://github.com/knyazewictor-dev/ai-brief-kit#test-the-first-release) · [Собрать бриф на русском](https://knyazewictor-dev.github.io/ai-brief-kit/)
+
 ## What happens after the demo?
 
 A dealer sells a car. Five minutes later an old stock feed puts it back on the website. A buyer asks for a test drive. Which system do you fix first?
